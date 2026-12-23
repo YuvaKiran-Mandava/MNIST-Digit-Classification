@@ -9,7 +9,8 @@ A Convolutional Neural Network (CNN) built with TensorFlow/Keras to classify han
 - Google Colab
 
 ## Results
-- **Test Accuracy:** ~99% (update with your exact result from Step 7)
+- **Test Accuracy:** 99.09%
+- **Test Loss:** 0.0260
 - **Epochs:** 5
 - **Batch Size:** 64
 
